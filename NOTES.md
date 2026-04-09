@@ -1,6 +1,6 @@
 ﻿# NOTES
 
-## Task 1 — SQL / SCD Type 2
+## Task 1 - SQL / SCD Type 2
 
 Для первой задачи выбрал BigQuery SQL.
 
@@ -22,7 +22,7 @@
 Что не покрывает полностью:
 - late-arriving changes задним числом без пересчета истории по заказу.
 
-## Task 2 — Python / GDPR
+## Task 2 - Python / GDPR
 
 Для второй задачи выбрал `pandas + cryptography + boto3`.
 

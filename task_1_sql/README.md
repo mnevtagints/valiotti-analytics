@@ -1,4 +1,4 @@
-# Task 1 — SQL / SCD Type 2
+# Task 1 - SQL / SCD Type 2
 
 Решение сделано на BigQuery SQL.
 
